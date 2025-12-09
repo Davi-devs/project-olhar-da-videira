@@ -1,0 +1,36 @@
+@media (max-width: 768px) {
+
+    #titulo-principal button {
+        font-size: 50px;
+        width: 300px;
+        font-weight: 500;
+        font-style: italic;
+    }
+
+    .nav-items {
+        border-radius: 1px;
+        gap: 10px;
+        padding: 0%;
+    }
+
+    .container-main {
+        border: 3px solid black;
+        width: 350px;
+        border-radius: 30px;
+    }
+
+    .container {
+        max-width: 370px;
+        border: 3px solid black;
+    }
+
+    .container ul {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container .box .galeria img {
+        width: 300px;
+    }
+}
